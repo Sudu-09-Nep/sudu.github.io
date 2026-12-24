@@ -186,7 +186,7 @@ As instructed, I practised the entire piece. Not once, not twice, but multiple t
 
 Eventually, I approached the band leader and spoke to him. He was happy enough with my request.
 
-The individual practice session was almost over.But there was something else.My section senior hadn't spoken to me since the previous evening.Not a word.And honestly, I was quite happy about it. Sometimes I genuinely wish he would leave the band. Imagine how peaceful my life would be! .Anyway, I was enjoying my little moment of peace when the time for collective practice arrived.
+The individual practice session was almost over. But there was something else. My section senior hadn't spoken to me since the previous evening. Not a word. And honestly, I was quite happy about it. Sometimes I genuinely wish he would leave the band. Imagine how peaceful my life would be!. Anyway, I was enjoying my little moment of peace when the time for collective practice arrived.
 
 The band leader called everyone together. One by one, the sections settled into their places. Instruments were assembled, people were chatting, and the usual noise of the band slowly began to settle.
 
