@@ -3,6 +3,8 @@ layout: post
 title: "What Mistake Did I Make?"
 date: 2026-12-24
 categories: reflection
+header:
+  teaser: /images/posts/band-practice.jpg
 tags:
   - reflection
   - music
@@ -10,6 +12,12 @@ tags:
   - self-doubt
   - identity
 ---
+
+**What Mistake Did I Make?**
+
+![What mistake did i do]({{ "/images/posts/band-practice.jpg" | relative_url}})
+[Source: pexels.com](https://www.pexels.com/photo/silhouette-of-a-person-under-a-starry-sky-7071068/?utm_source=chatgpt.com)
+
 I have been told to change almost everything about myself. The way I behave, the way I talk, the way I walk, the way I laugh. Literally everything!
 
 And innocently enough, I accepted it. Somehow, even my conscience agrees. Yes, I should change. I should become a better version of myself, someone better than who I was yesterday.
