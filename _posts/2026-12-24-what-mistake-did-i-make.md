@@ -13,8 +13,6 @@ tags:
   - identity
 ---
 
-**What Mistake Did I Make?**
-
 ![What mistake did i do]({{ "/images/posts/band-practice.jpg" | relative_url}})
 [Source: pexels.com](https://www.pexels.com/photo/silhouette-of-a-person-under-a-starry-sky-7071068/?utm_source=chatgpt.com)
 
@@ -98,25 +96,13 @@ I wasn't confident at all. A thought crossed my mind.
 
 Perhaps I should step back. I shouldn't play. I don't want to ruin the band's performance. Let them play properly. It will sound better without me.
 
-My section senior was standing right next to me.
-
-I looked at him, then at my euphonium.
-
-And then, quite cleverly, I thought, I could avoid the entire situation.
+My section senior was standing right next to me.I looked at him, then at my euphonium.And then, quite cleverly, I thought, I could avoid the entire situation.
 
 I turned my euphonium bell away from him so that he wouldn't hear me. I pretended to play the notes, moved my body as though I was vibing with the music and maintained the perfect appearance of someone enjoying the performance.
 
 But the truth?
 
-I didn't play a single note of that piece.
-
-Not one.
-
-The piece ended.
-
-I thought I had managed to escape.
-
-Then my senior turned towards me.
+I didn't play a single note of that piece.Not one.The piece ended.I thought I had managed to escape.Then my senior turned towards me.
 
 This time, he wasn't angry. He simply looked at me. For what felt like thirty seconds, he stood there, staring with an expression I couldn't quite understand.
 
@@ -170,7 +156,7 @@ What the hell?
 
 How did he know?
 
-How did this fellow know me so well?
+How did this fellow know?
 
 I had no idea what to say. I was still trying to process what had just happened when, after a few moments, he said something that made my heart skip a beat.
 
@@ -200,17 +186,7 @@ As instructed, I practised the entire piece. Not once, not twice, but multiple t
 
 Eventually, I approached the band leader and spoke to him. He was happy enough with my request.
 
-The individual practice session was almost over.
-
-But there was something else.
-
-My section senior hadn't spoken to me since the previous evening.
-
-Not a word.
-
-And honestly, I was quite happy about it. Sometimes I genuinely wish he would leave the band. Imagine how peaceful my life would be!
-
-Anyway, I was enjoying my little moment of peace when the time for collective practice arrived.
+The individual practice session was almost over.But there was something else.My section senior hadn't spoken to me since the previous evening.Not a word.And honestly, I was quite happy about it. Sometimes I genuinely wish he would leave the band. Imagine how peaceful my life would be! .Anyway, I was enjoying my little moment of peace when the time for collective practice arrived.
 
 The band leader called everyone together. One by one, the sections settled into their places. Instruments were assembled, people were chatting, and the usual noise of the band slowly began to settle.
 
@@ -228,17 +204,13 @@ Me?
 
 I looked around, trying to understand what was happening.
 
-I hadn't expected this. In fact, I hadn't even considered that I would have to speak in front of everyone at the beginning of the session.
-
-And suddenly, all sorts of thoughts began running through my mind.
+I hadn't expected this. In fact, I hadn't even considered that I would have to speak in front of everyone at the beginning of the session. And suddenly, all sorts of thoughts began running through my mind.
 
 What should I say?
 
 What will my friends think?
 
 What if I mess up again?
-
-What if I cannot even speak properly?
 
 There I was, standing in front of everyone, trying to gather my thoughts.
 
@@ -260,53 +232,25 @@ I panicked.
 
 My eyes rushed towards the score, but the notes seemed to be dancing on the page. For a moment, I felt as though some monster was sitting there, laughing at me.
 
-I started playing.
-
-Or at least, I tried.
-
-I rushed through the piece terribly.
-
-The band leader looked disappointed. I could sense the attention of everyone around me. I glanced towards my section senior.
-
-And there he was.
-
-Standing patiently, looking at me with a grin.
+I started playing. Or at least, I tried. I rushed through the piece terribly. The band leader looked disappointed. I could sense the attention of everyone around me. I glanced towards my section senior. And there he was. Standing patiently, looking at me with a grin.
 
 Of course! Look at him enjoying this!
 
-The band leader asked me to play again, this time on my own.
-
-I took a breath.
-
-Started counting.
+The band leader asked me to play again, this time on my own.I took a breath. Started counting.
 
 "One, two, three, four."
 
-I even began tapping my foot to maintain the tempo.
-
-For a moment, I thought I had it.
-
-Then, after three measures, I rushed again.
+I even began tapping my foot to maintain the tempo. For a moment, I thought I had it. Then, after three measures, I rushed again.
 
 Oh, come on!
 
-A third chance.
-
-I tried once more.
-
-And, well, you can probably guess what happened.
-
-I rushed again.
-
-The band leader finally told me to practise and come back the following day.
-
-And just like that, the entire drama was over.
+A third chance. I tried once more. And, well, you can probably guess what happened. I rushed again. The band leader finally told me to practise and come back the following day. And just like that, the entire drama was over.
 
 I returned, feeling like a complete failure.
 
 I didn't know where to look or what to say. I had made a fool of myself in front of everyone, and I was quite certain that nobody could have missed it.
 
-Then my senior approached me.
+Then my senior said.
 
 "I am proud of you."
 
@@ -326,13 +270,7 @@ And now he was telling me he was proud?
 
 I couldn't understand it.
 
-I knew who I was. Or at least, I thought I did. The same careless, negligent person who never seemed to get things right when it mattered.
-
-Why couldn't I express what I already knew?
-
-Why did everything become so difficult the moment someone expected something from me?
-
-I don't know what came over me, but all the frustration and disappointment that had been building up inside suddenly came out.
+I knew who I was. Or at least, I thought I did. The same careless, negligent person who never seemed to get things right when it mattered. Why couldn't I express what I already knew? Why did everything become so difficult the moment someone expected something from me? I don't know what came over me, but all the frustration and disappointment that had been building up inside suddenly came out.
 
 "I am a waste, brooo. Sorry, bro."
 
@@ -344,7 +282,7 @@ I felt like crying.
 
 I hadn't enjoyed a single moment of the previous evening's practice, nor had I enjoyed anything that had happened that day. Yet, somehow, I couldn't explain why.
 
-I wasn't the person I had appeared to be that afternoon. And I wasn't necessarily the person everyone thought they had seen.
+I wasn't the person I had appeared to be that evening. And I wasn't necessarily the person everyone thought they had seen.
 
 But how could I explain that to anyone?
 
